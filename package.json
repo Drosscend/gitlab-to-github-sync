@@ -19,7 +19,7 @@
   "author": "Kévin Véronési",
   "license": "MIT",
   "dependencies": {
-    "simple-git": "^4.1.0"
+    "simple-git": "^4.3.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
